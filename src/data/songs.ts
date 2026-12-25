@@ -809,4 +809,46 @@ la1 mi2 re3 - re3 re3 la2 - mi1 mi3 re3 - re3 sol3 la3 -
 do1 sol1 do2 - re3 re3 la3 - si1 sol3 re3 - re3 re3 la3 -
 (sol1+la1+do3+fa3+sol3)`
   },
+  {
+    id: '8',
+    title: "It's me, It's Verity",
+    artist: "Horror Skunx",
+    thumbnail: 'https://i.ytimg.com/vi/tVlKLpxyCBY/maxresdefault.jpg',
+    sheetPath: './genshinsheet/8.genshinsheet',
+    difficulty: 'hard',
+    pcNotes: `[NY] [DHQ] C [DHQ] [NY] [DHQ] C [DHQ] [NW] [DHQ] [CY] [DHQ] N [DHQ] C [DHQ]
+[RX] [FHS] [NR] [FHS] [RX] [FHQS] N [FHSU] C [DGJ] M [DGJ] C [DGJ] M [DGJQ]
+[NY] [DHQ] C [DHQ] [NY] [DHQ] C [DHQ] [NW] [DHQ] [CY] [DHQ] N [DHQ] C [DHQ]
+[RX] [FHS] [NR] [FHS] [RX] [FHQS] N [FHSU] C [DGJ] M [DGJ] C [DGJ] M [DGJ]
+N [DHQ] [CY] [DHQY] [NT] [DHQT] [CR] [DHQR] [EN] [DHQ] C [DHQ] N [DHQ] [CT] [DHQT]
+[RX] [FHS] N [FHS] X [FHRS] [NR] [FHRS] [CE] [DGJ] M [DGJ] C [DGJ] [MU] [DGJ]
+[NY] [DHQ] C [DHQ] N [DEHQ] [CY] [DHQY] [NQ] [DHQ] [CY] [DHQ] N [DHQY] [CT] [DHQT]
+[RX] [FHS] N [FHS] X [FHRS] [NR] [FHRS] [CE] [DGJ] M [DGJ] C [DGJ] [MU] [DGJ]
+[NY] [DHQ] C [DHQ] N [DHQ] C [DHQ] [NY] [DHQY] [CY] [DHQY] [EN] [DHQ] C [DEHQ]
+[NY] [DHQY] [CY] [DHQY] [EN] [DHQ] C [DHQ] [XY] [FHSY] [NY] [FHSY] [QX] [FHS] [NY] [FHSY]
+[CE] [DGJR] [EM] [DGJW] [CE] [DGJ] M [DGJ] [NY] [DHQ] C [DHQ] [NY] [DHQ] C [DHQ]
+[NW] [DHQ] [CY] [DHQ] N [DHQ] C [DHQ] [RX] [FHS] [NR] [FHS] [RX] [FHQS] N [FHSU]
+C [DGJ] M [DGJ] C [DGJ] M [DGJQ] [NY] [DHQ] C [DHQ] [NY] [DHQ] C [DHQ]
+[NW] [DHQ] [CY] [DHQ] N [DHQ] C [DHQ] [RX] [FHS] [NR] [FHS] [RX] [FHQS] N [FHSU]
+C [DGJ] M [DGJ] C [DGJ] M [DGJ] N [DHQ] [CY] [DHQY] [NT] [DHQT] [CR] [DHQR]
+[EN] [DHQ] C [DHQ] N [DHQ] [CT] [DHQT] [RX] [FHS] N [FHS] X [FHRS] [NR] [FHRS]
+[CE] [DGJ] M [DGJ] C [DGJ] [MU] [DGJ] [NY] [DHQ] C [DHQ] N [DHQ] C [DHQ]`,
+    mobileNotes: `(la1+la3) (mi2+la2+do3) mi1 (mi2+la2+do3) (la1+la3) (mi2+la2+do3) mi1 (mi2+la2+do3) (la1+re3) (mi2+la2+do3) (mi1+la3) (mi2+la2+do3) la1 (mi2+la2+do3) mi1 (mi2+la2+do3)
+(fa3+re1) (fa2+la2+re2) (la1+fa3) (fa2+la2+re2) (fa3+re1) (fa2+la2+do3+re2) la1 (fa2+la2+re2+si3) mi1 (mi2+sol2+si2) si1 (mi2+sol2+si2) mi1 (mi2+sol2+si2) si1 (mi2+sol2+si2+do3)
+(la1+la3) (mi2+la2+do3) mi1 (mi2+la2+do3) (la1+la3) (mi2+la2+do3) mi1 (mi2+la2+do3) (la1+re3) (mi2+la2+do3) (mi1+la3) (mi2+la2+do3) la1 (mi2+la2+do3) mi1 (mi2+la2+do3)
+(fa3+re1) (fa2+la2+re2) (la1+fa3) (fa2+la2+re2) (fa3+re1) (fa2+la2+do3+re2) la1 (fa2+la2+re2+si3) mi1 (mi2+sol2+si2) si1 (mi2+sol2+si2) mi1 (mi2+sol2+si2) si1 (mi2+sol2+si2)
+la1 (mi2+la2+do3) (mi1+la3) (mi2+la2+do3+la3) (la1+sol3) (mi2+la2+do3+sol3) (mi1+fa3) (mi2+la2+do3+fa3) (mi3+la1) (mi2+la2+do3) mi1 (mi2+la2+do3) la1 (mi2+la2+do3) (mi1+sol3) (mi2+la2+do3+sol3)
+(fa3+re1) (fa2+la2+re2) la1 (fa2+la2+re2) re1 (fa2+la2+fa3+re2) (la1+fa3) (fa2+la2+fa3+re2) (mi1+mi3) (mi2+sol2+si2) si1 (mi2+sol2+si2) mi1 (mi2+sol2+si2) (si1+si3) (mi2+sol2+si2)
+(la1+la3) (mi2+la2+do3) mi1 (mi2+la2+do3) la1 (mi2+mi3+la2+do3) (mi1+la3) (mi2+la2+do3+la3) (la1+do3) (mi2+la2+do3) (mi1+la3) (mi2+la2+do3) la1 (mi2+la2+do3+la3) (mi1+sol3) (mi2+la2+do3+sol3)
+(fa3+re1) (fa2+la2+re2) la1 (fa2+la2+re2) re1 (fa2+la2+fa3+re2) (la1+fa3) (fa2+la2+fa3+re2) (mi1+mi3) (mi2+sol2+si2) si1 (mi2+sol2+si2) mi1 (mi2+sol2+si2) (si1+si3) (mi2+sol2+si2)
+(la1+la3) (mi2+la2+do3) mi1 (mi2+la2+do3) la1 (mi2+la2+do3) mi1 (mi2+la2+do3) (la1+la3) (mi2+la2+do3+la3) (mi1+la3) (mi2+la2+do3+la3) (mi3+la1) (mi2+la2+do3) mi1 (mi2+mi3+la2+do3)
+(la1+la3) (mi2+la2+do3+la3) (mi1+la3) (mi2+la2+do3+la3) (mi3+la1) (mi2+la2+do3) mi1 (mi2+la2+do3) (re1+la3) (fa2+la2+re2+la3) (la1+la3) (fa2+la2+re2+la3) (do3+re1) (fa2+la2+re2) (la1+la3) (fa2+la2+re2+la3)
+(mi1+mi3) (mi2+sol2+si2+fa3) (mi3+si1) (mi2+sol2+si2+re3) (mi1+mi3) (mi2+sol2+si2) si1 (mi2+sol2+si2) (la1+la3) (mi2+la2+do3) mi1 (mi2+la2+do3) (la1+la3) (mi2+la2+do3) mi1 (mi2+la2+do3)
+(la1+re3) (mi2+la2+do3) (mi1+la3) (mi2+la2+do3) la1 (mi2+la2+do3) mi1 (mi2+la2+do3) (fa3+re1) (fa2+la2+re2) (la1+fa3) (fa2+la2+re2) (fa3+re1) (fa2+la2+do3+re2) la1 (fa2+la2+re2+si3)
+mi1 (mi2+sol2+si2) si1 (mi2+sol2+si2) mi1 (mi2+sol2+si2) si1 (mi2+sol2+si2+do3) (la1+la3) (mi2+la2+do3) mi1 (mi2+la2+do3) (la1+la3) (mi2+la2+do3) mi1 (mi2+la2+do3)
+(la1+re3) (mi2+la2+do3) (mi1+la3) (mi2+la2+do3) la1 (mi2+la2+do3) mi1 (mi2+la2+do3) (fa3+re1) (fa2+la2+re2) (la1+fa3) (fa2+la2+re2) (fa3+re1) (fa2+la2+do3+re2) la1 (fa2+la2+re2+si3)
+mi1 (mi2+sol2+si2) si1 (mi2+sol2+si2) mi1 (mi2+sol2+si2) si1 (mi2+sol2+si2) la1 (mi2+la2+do3) (mi1+la3) (mi2+la2+do3+la3) (la1+sol3) (mi2+la2+do3+sol3) (mi1+fa3) (mi2+la2+do3+fa3)
+(mi3+la1) (mi2+la2+do3) mi1 (mi2+la2+do3) la1 (mi2+la2+do3) (mi1+sol3) (mi2+la2+do3+sol3) (fa3+re1) (fa2+la2+re2) la1 (fa2+la2+re2) re1 (fa2+la2+fa3+re2) (la1+fa3) (fa2+la2+fa3+re2)
+(mi1+mi3) (mi2+sol2+si2) si1 (mi2+sol2+si2) mi1 (mi2+sol2+si2) (si1+si3) (mi2+sol2+si2) (la1+la3) (mi2+la2+do3) mi1 (mi2+la2+do3) la1 (mi2+la2+do3) mi1 (mi2+la2+do3)`
+  },
 ];
