@@ -995,4 +995,46 @@ do1 rest(3) (sol1+mi1+mi2+do3+do1) (sol1+mi1+do1) (sol1+mi1+mi2+do3+do1) - (do2+
 (do2+mi2+la2+si2+si3) - (do2+mi1+la1) - (mi1+la1+do1) - la1 - (do2+mi2+la2) - (do2+mi1+la1) - (mi1+la1+do1) - mi1 -
 (mi3+do3+sol3+si3+do1)`
   },
+  {
+    id: '10',
+    title: "I Can't Handle Change",
+    artist: "ROAR",
+    thumbnail: 'https://i.ytimg.com/vi/J6GE0XnIv7A/maxresdefault.jpg',
+    sheetPath: './genshinsheet/10.genshinsheet',
+    difficulty: 'hard',
+    pcNotes: `[ABCZ] rest(21) D - [SWX] - [NX] X [CDEX] - [CFRTX] - C C [BCGT] -
+[BHVXY] - [BV] [BV] [BJMUV] - [NQVWX] - N N [NSW] - [AENRV] - V V
+[FRV] - [AENRV] - N - [FNR] - [ADETZ] - C B [AZ] - [DESTZ] -
+C - [ACDEX] - [SWX] - X X [CDEX] - [CFRTX] - C C [BCGT] -
+[BHVXY] - [BV] [BV] [BJMUV] - [NQVWX] - N N [JNSWX] - [CENQR] - V [FNQRV]
+- V [CENQR] - N [FNQRV] - N [DGJUZ] rest(3) Z rest(3) [AJTUZ] rest(3) B -
+N - [ADHNY] rest(3) N rest(3) [EHNY] -- C - C -- [FJNRX] rest(3) X rest(3)
+[FRWX] rest(3) [JMUX] rest(3) [BJMU] rest(3) [ABHNQ] rest(3) [BGJTW] - N - [JNRVW] - M -
+[DGJUZ] rest(3) Z rest(3) [AJTUZ] rest(3) B - N - [ADHNY] rest(3) N rest(3) [EHNY] --
+C - C -- [FJNRX] rest(3) X rest(3) [FRWX] rest(3) [JMUX] rest(3) [BJMU] rest(3) [ABHNQ] rest(3)
+[BGJTW] - N - [JNRVW] - M - [DGJUZ] rest(3) [AZ] - [AZ] - [JQTUZ] rest(3)
+[BGQ] - [HN] - [ADHNY] rest(3) N - N - [EHNY] rest(3) [CDG] - [CD] -
+[FJNRX] rest(3) [VX] - X - [FRSWX] rest(3) [JMUX] - X - [BGJMU] rest(3) [AHQSX] -
+[CD] - [FGJVW] - [BG] - [HJRVW] - [JM] - [DGJUZ] rest(3) [AZ] - [AZ] -
+[JQTUZ] rest(3) [BGQ] - [HN] - [ADHNY] rest(3) N - N - [EHNY] rest(3) [CDG] -
+[CD] - [FJNRX] rest(3) [VX] - X - [FRSWX] rest(3) [JMUX] - X - [BGJMU] rest(3)
+[AHQSX] - [CD] - [FGJVW] - [BG] - [HJRVW] - [JM]`,
+    mobileNotes: `(do2+sol1+mi1+do1) rest(21) mi2 - (re2+re3+re1) - (la1+re1) re1 (mi1+mi2+mi3+re1) - (mi1+fa2+fa3+sol3+re1) - mi1 mi1 (sol1+mi1+sol2+sol3) -
+(sol1+la2+fa1+re1+la3) - (sol1+fa1) (sol1+fa1) (sol1+si2+si1+si3+fa1) - (la1+do3+fa1+re3+re1) - la1 la1 (la1+re2+re3) - (do2+mi3+la1+fa3+fa1) - fa1 fa1
+(fa2+fa3+fa1) - (do2+mi3+la1+fa3+fa1) - la1 - (fa2+la1+fa3) - (do2+mi2+mi3+sol3+do1) - mi1 sol1 (do2+do1) - (mi2+mi3+re2+sol3+do1) -
+mi1 - (do2+mi1+mi2+mi3+re1) - (re2+re3+re1) - re1 re1 (mi1+mi2+mi3+re1) - (mi1+fa2+fa3+sol3+re1) - mi1 mi1 (sol1+mi1+sol2+sol3) -
+(sol1+la2+fa1+re1+la3) - (sol1+fa1) (sol1+fa1) (sol1+si2+si1+si3+fa1) - (la1+do3+fa1+re3+re1) - la1 la1 (si2+la1+re2+re3+re1) - (mi1+mi3+la1+do3+fa3) - fa1 (fa2+la1+do3+fa3+fa1)
+- fa1 (mi1+mi3+la1+do3+fa3) - la1 (fa2+la1+do3+fa3+fa1) - la1 (mi2+sol2+si2+si3+do1) rest(3) do1 rest(3) (do2+si2+sol3+si3+do1) rest(3) sol1 -
+la1 - (do2+mi2+la2+la1+la3) rest(3) la1 rest(3) (mi3+la2+la1+la3) -- mi1 - mi1 -- (fa2+si2+la1+fa3+re1) rest(3) re1 rest(3)
+(fa2+fa3+re3+re1) rest(3) (si2+si1+si3+re1) rest(3) (sol1+si2+si1+si3) rest(3) (do2+sol1+la2+la1+do3) rest(3) (sol1+sol2+si2+sol3+re3) - la1 - (si2+la1+fa3+fa1+re3) - si1 -
+(mi2+sol2+si2+si3+do1) rest(3) do1 rest(3) (do2+si2+sol3+si3+do1) rest(3) sol1 - la1 - (do2+mi2+la2+la1+la3) rest(3) la1 rest(3) (mi3+la2+la1+la3) --
+mi1 - mi1 -- (fa2+si2+la1+fa3+re1) rest(3) re1 rest(3) (fa2+fa3+re3+re1) rest(3) (si2+si1+si3+re1) rest(3) (sol1+si2+si1+si3) rest(3) (do2+sol1+la2+la1+do3) rest(3)
+(sol1+sol2+si2+sol3+re3) - la1 - (si2+la1+fa3+fa1+re3) - si1 - (mi2+sol2+si2+si3+do1) rest(3) (do2+do1) - (do2+do1) - (si2+do3+sol3+si3+do1) rest(3)
+(sol1+sol2+do3) - (la2+la1) - (do2+mi2+la2+la1+la3) rest(3) la1 - la1 - (mi3+la2+la1+la3) rest(3) (mi1+mi2+sol2) - (mi1+mi2) -
+(fa2+si2+la1+fa3+re1) rest(3) (fa1+re1) - re1 - (fa2+fa3+re2+re3+re1) rest(3) (si2+si1+si3+re1) - re1 - (sol1+sol2+si2+si1+si3) rest(3) (do2+la2+do3+re2+re1) -
+(mi1+mi2) - (fa2+sol2+si2+fa1+re3) - (sol1+sol2) - (la2+si2+fa3+fa1+re3) - (si2+si1) - (mi2+sol2+si2+si3+do1) rest(3) (do2+do1) - (do2+do1) -
+(si2+do3+sol3+si3+do1) rest(3) (sol1+sol2+do3) - (la2+la1) - (do2+mi2+la2+la1+la3) rest(3) la1 - la1 - (mi3+la2+la1+la3) rest(3) (mi1+mi2+sol2) -
+(mi1+mi2) - (fa2+si2+la1+fa3+re1) rest(3) (fa1+re1) - re1 - (fa2+fa3+re2+re3+re1) rest(3) (si2+si1+si3+re1) - re1 - (sol1+sol2+si2+si1+si3) rest(3)
+(do2+la2+do3+re2+re1) - (mi1+mi2) - (fa2+sol2+si2+fa1+re3) - (sol1+sol2) - (la2+si2+fa3+fa1+re3) - (si2+si1)`
+  },
 ];
