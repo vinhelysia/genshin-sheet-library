@@ -685,4 +685,128 @@ sol2 mi3 do3 sol2 mi3 do3 (do2+fa3) do3 sol2 fa3 do3 sol2 fa3 do3 (do2+mi3) rest
 re3 (mi2+do1) fa2 sol2 do3 (re2+fa1) mi2 fa2 do3 fa2 rest(14) (sol1+do3) -- re2 fa2 --
 do3 rest(4) (sol1+si2) rest(22) (sol2+do1)`
   },
+  {
+    id: '7',
+    title: "Drowning Love",
+    artist: "Chasing Kou",
+    thumbnail: 'https://i.ytimg.com/vi/pZGtdk9FlYE/maxresdefault.jpg',
+    sheetPath: './genshinsheet/7.genshinsheet',
+    difficulty: 'hard',
+    pcNotes: `N C - N M A - G B B - M A M - B
+V B - M A M - B Z Z - M A S - G
+N C - N M A - G B B - M A M - B
+V B - M A M - B Z Z - M A S - G
+N D - H J Q - T B G - J Q J - G
+V G - J Q J - G Z A - J Q W - T
+N D - H J Q - T B G - J Q J - G
+V G - J Q J - G Z A - J Q W - T
+N C - N M A - G B B - M A M - B
+V B - M A M - B Z Z - M A S - G
+[ABDN] C - N [EMQT] A - G B B - M A M - B
+V B - M A M - B Z Z - M A S - G
+[NT] [DEQ] - H J Q - T B G - J Q J - G
+V G - J Q J - G Z A - J Q W - T
+N D - H J Q - T B G - J Q J - G
+V G - J Q J - G Z A - J [AQ] [SW] - [GT]
+[ABDV] -- [ABD] Z [ABD] -- [ABSV] -- [ABD] Z [ABS] -- [ABDV] rest(3) [AZ] rest(3)
+[MV] rest(3) [TZ] [EQ] -- [CM] A - S G S - A [MWY] A -
+S G S - A [CM] A - S G S - A [CH] S -
+A M A - S [ABDV] -- [ABD] Z [ABD] -- [ABSV] -- [ABD] Z [ABS]
+-- [ABDV] rest(3) [AZ] rest(3) [MV] rest(3) [TZ] [EQ] -- [CM] A - S G S
+- A [MWY] A - S G S - A [CM] A - S G S
+- A [CH] S - A M A - S [EGQV] -- [EGQ] A [EGQ] --
+[FGQW] -- [EGQ] A [GQW] -- [EGQV] rest(3) [AQ] rest(3) [FJ] rest(3) [AT] [EQ] -- [CJ]
+Q - W T W - Q [JWY] Q - W T W - Q [CJ]
+Q - W [TU] W - Q [DY] W - Q T W - Q [EGQV]
+-- [EGQ] A [EGQ] -- [FGQW] -- [EGQ] A [GQW] -- [EGQV] rest(3) [AQ] rest(3) [FJ]
+rest(3) [AT] [EQ] -- [CJ] Q - W T W - Q [JWY] Q - W
+T W - Q [CJ] Q - W [TU] W - Q [DY] W - Q
+T W - Q [ENQY] D - H J Q - T B G - J
+Q J - G V G - J Q J - G Z A - J
+Q W - T [ENQY] D - H J Q - T B G - J
+Q J - G V G - J Q J - G Z A - J
+Q W - T N C - N [EM] A - G B B - M
+[AT] M - B V B - M [AT] M - B Z Z - M
+[AT] S - G N C - N [EM] A - G B B - M
+[AT] M - B V rest(15) [DN] [AGW] - J rest(6) H J - Q rest(5)
+B rest(6) [BGQ] W - J rest(5) H - J [RS] rest(12) [BD] H W J
+rest(6) H J - Q rest(5) C rest(6) H [JW] - J rest(5) H - J
+- G W - E -- J rest(5) [DN] G W - J rest(5) H -
+J Q rest(6) C rest(5) W [EU] - J rest(6) H J - [EG] rest(12) [BDH]
+W - J rest(5) H - J [CG] rest(12) W -- J rest(6) H J rest(14)
+Z B Z - [RSWY] D G - [HM] G D - [CNQ] G D -
+[NW] H G - [AEX] H G - [BR] H G - [BGST] H G -
+Z B Z - [RSWY] D G - [HM] G D - [CNQ] G D -
+[NW] H G - [AEX] H G - [BR] H G - [BGSW] H G -
+Z W W - [BU] E H - [MN] H E - [TV] E H -
+[BNT] E H - [CT] E H - [CRX] W H - [MT] W H -
+[WZ] Y E - [BE] Y E - [MNR] Y T - [TV] Y T -
+[BEN] Y E - [EX] Y E - [CEX] Y E - [EM] Y E -
+Z B Z - S S H - N B S - S S N -
+N C S - S S N - C D S - S G H -
+Z B Z - S S H - N B S - S S N -
+N C S - S S N - C D S - S G H -
+Z B A - W W Y - M G W - W W H -
+N D W - W W H - C E W - W T Y -
+Z B A - W W Y - M T W - W W Y -
+[BNQRT]`,
+    mobileNotes: `la1 mi1 - la1 si1 do2 - sol2 sol1 sol1 - si1 do2 si1 - sol1
+fa1 sol1 - si1 do2 si1 - sol1 do1 do1 - si1 do2 re2 - sol2
+la1 mi1 - la1 si1 do2 - sol2 sol1 sol1 - si1 do2 si1 - sol1
+fa1 sol1 - si1 do2 si1 - sol1 do1 do1 - si1 do2 re2 - sol2
+la1 mi2 - la2 si2 do3 - sol3 sol1 sol2 - si2 do3 si2 - sol2
+fa1 sol2 - si2 do3 si2 - sol2 do1 do2 - si2 do3 re3 - sol3
+la1 mi2 - la2 si2 do3 - sol3 sol1 sol2 - si2 do3 si2 - sol2
+fa1 sol2 - si2 do3 si2 - sol2 do1 do2 - si2 do3 re3 - sol3
+la1 mi1 - la1 si1 do2 - sol2 sol1 sol1 - si1 do2 si1 - sol1
+fa1 sol1 - si1 do2 si1 - sol1 do1 do1 - si1 do2 re2 - sol2
+(do2+sol1+mi2+la1) mi1 - la1 (mi3+si1+do3+sol3) do2 - sol2 sol1 sol1 - si1 do2 si1 - sol1
+fa1 sol1 - si1 do2 si1 - sol1 do1 do1 - si1 do2 re2 - sol2
+(la1+sol3) (mi2+mi3+do3) - la2 si2 do3 - sol3 sol1 sol2 - si2 do3 si2 - sol2
+fa1 sol2 - si2 do3 si2 - sol2 do1 do2 - si2 do3 re3 - sol3
+la1 mi2 - la2 si2 do3 - sol3 sol1 sol2 - si2 do3 si2 - sol2
+fa1 sol2 - si2 do3 si2 - sol2 do1 do2 - si2 (do2+do3) (re2+re3) - (sol2+sol3)
+(do2+sol1+mi2+fa1) -- (do2+sol1+mi2) do1 (do2+sol1+mi2) -- (do2+sol1+re2+fa1) -- (do2+sol1+mi2) do1 (do2+sol1+re2) -- (do2+sol1+mi2+fa1) rest(3) (do2+do1) rest(3)
+(si1+fa1) rest(3) (sol3+do1) (mi3+do3) -- (mi1+si1) do2 - re2 sol2 re2 - do2 (si1+re3+la3) do2 -
+re2 sol2 re2 - do2 (mi1+si1) do2 - re2 sol2 re2 - do2 (mi1+la2) re2 -
+do2 si1 do2 - re2 (do2+sol1+mi2+fa1) -- (do2+sol1+mi2) do1 (do2+sol1+mi2) -- (do2+sol1+re2+fa1) -- (do2+sol1+mi2) do1 (do2+sol1+re2)
+-- (do2+sol1+mi2+fa1) rest(3) (do2+do1) rest(3) (si1+fa1) rest(3) (sol3+do1) (mi3+do3) -- (mi1+si1) do2 - re2 sol2 re2
+- do2 (si1+re3+la3) do2 - re2 sol2 re2 - do2 (mi1+si1) do2 - re2 sol2 re2
+- do2 (mi1+la2) re2 - do2 si1 do2 - re2 (mi3+sol2+do3+fa1) -- (mi3+sol2+do3) do2 (mi3+sol2+do3) --
+(fa2+sol2+do3+re3) -- (mi3+sol2+do3) do2 (sol2+do3+re3) -- (mi3+sol2+do3+fa1) rest(3) (do2+do3) rest(3) (fa2+si2) rest(3) (do2+sol3) (mi3+do3) -- (mi1+si2)
+do3 - re3 sol3 re3 - do3 (si2+re3+la3) do3 - re3 sol3 re3 - do3 (mi1+si2)
+do3 - re3 (sol3+si3) re3 - do3 (mi2+la3) re3 - do3 sol3 re3 - do3 (mi3+sol2+do3+fa1)
+-- (mi3+sol2+do3) do2 (mi3+sol2+do3) -- (fa2+sol2+do3+re3) -- (mi3+sol2+do3) do2 (sol2+do3+re3) -- (mi3+sol2+do3+fa1) rest(3) (do2+do3) rest(3) (fa2+si2)
+rest(3) (do2+sol3) (mi3+do3) -- (mi1+si2) do3 - re3 sol3 re3 - do3 (si2+re3+la3) do3 - re3
+sol3 re3 - do3 (mi1+si2) do3 - re3 (sol3+si3) re3 - do3 (mi2+la3) re3 - do3
+sol3 re3 - do3 (mi3+la1+do3+la3) mi2 - la2 si2 do3 - sol3 sol1 sol2 - si2
+do3 si2 - sol2 fa1 sol2 - si2 do3 si2 - sol2 do1 do2 - si2
+do3 re3 - sol3 (mi3+la1+do3+la3) mi2 - la2 si2 do3 - sol3 sol1 sol2 - si2
+do3 si2 - sol2 fa1 sol2 - si2 do3 si2 - sol2 do1 do2 - si2
+do3 re3 - sol3 la1 mi1 - la1 (mi3+si1) do2 - sol2 sol1 sol1 - si1
+(do2+sol3) si1 - sol1 fa1 sol1 - si1 (do2+sol3) si1 - sol1 do1 do1 - si1
+(do2+sol3) re2 - sol2 la1 mi1 - la1 (mi3+si1) do2 - sol2 sol1 sol1 - si1
+(do2+sol3) si1 - sol1 fa1 rest(15) (mi2+la1) (do2+sol2+re3) - si2 rest(6) la2 si2 - do3 rest(5)
+sol1 rest(6) (sol1+sol2+do3) re3 - si2 rest(5) la2 - si2 (fa3+re2) rest(12) (sol1+mi2) la2 re3 si2
+rest(6) la2 si2 - do3 rest(5) mi1 rest(6) la2 (si2+re3) - si2 rest(5) la2 - si2
+- sol2 re3 - mi3 -- si2 rest(5) (mi2+la1) sol2 re3 - si2 rest(5) la2 -
+si2 do3 rest(6) mi1 rest(5) re3 (mi3+si3) - si2 rest(6) la2 si2 - (mi3+sol2) rest(12) (sol1+mi2+la2)
+re3 - si2 rest(5) la2 - si2 (mi1+sol2) rest(12) re3 -- si2 rest(6) la2 si2 rest(14)
+do1 sol1 do1 - (fa3+re2+re3+la3) mi2 sol2 - (la2+si1) sol2 mi2 - (mi1+la1+do3) sol2 mi2 -
+(la1+re3) la2 sol2 - (do2+mi3+re1) la2 sol2 - (sol1+fa3) la2 sol2 - (sol1+sol2+re2+sol3) la2 sol2 -
+do1 sol1 do1 - (fa3+re2+re3+la3) mi2 sol2 - (la2+si1) sol2 mi2 - (mi1+la1+do3) sol2 mi2 -
+(la1+re3) la2 sol2 - (do2+mi3+re1) la2 sol2 - (sol1+fa3) la2 sol2 - (sol1+sol2+re2+re3) la2 sol2 -
+do1 re3 re3 - (sol1+si3) mi3 la2 - (si1+la1) la2 mi3 - (sol3+fa1) mi3 la2 -
+(sol1+la1+sol3) mi3 la2 - (mi1+sol3) mi3 la2 - (mi1+fa3+re1) re3 la2 - (si1+sol3) re3 la2 -
+(re3+do1) la3 mi3 - (sol1+mi3) la3 mi3 - (si1+la1+fa3) la3 sol3 - (sol3+fa1) la3 sol3 -
+(sol1+mi3+la1) la3 mi3 - (mi3+re1) la3 mi3 - (mi1+mi3+re1) la3 mi3 - (mi3+si1) la3 mi3 -
+do1 sol1 do1 - re2 re2 la2 - la1 sol1 re2 - re2 re2 la1 -
+la1 mi1 re2 - re2 re2 la1 - mi1 mi2 re2 - re2 sol2 la2 -
+do1 sol1 do1 - re2 re2 la2 - la1 sol1 re2 - re2 re2 la1 -
+la1 mi1 re2 - re2 re2 la1 - mi1 mi2 re2 - re2 sol2 la2 -
+do1 sol1 do2 - re3 re3 la3 - si1 sol2 re3 - re3 re3 la2 -
+la1 mi2 re3 - re3 re3 la2 - mi1 mi3 re3 - re3 sol3 la3 -
+do1 sol1 do2 - re3 re3 la3 - si1 sol3 re3 - re3 re3 la3 -
+(sol1+la1+do3+fa3+sol3)`
+  },
 ];
